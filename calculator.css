@@ -1,0 +1,22 @@
+*, *::before, *::after {
+box-sizing: border-box;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-weight: normal;
+
+}
+
+body {
+padding: 0;
+margin: 0;
+background: #ffffff
+
+
+}
+
+.calculator-grid {
+display :  grid;
+justify-content: center;
+align-items:center;
+min-height:100hv;
+grid-template-column: repeat(4, 100px)
+}
